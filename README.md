@@ -1,20 +1,20 @@
-### Olá, eu sou o Paulo Miguel
+### Olá, eu sou o Miguel
 
-Desenvolvedor focado na criação de aplicações **Mobile** e **Desktop** funcionais, com atenção à experiência do usuário, segurança de dados e arquitetura limpa. Atualmente cursando **Análise e Desenvolvimento de Sistemas (ADS)**.
+Desenvolvedor de software (**Mobile** e **Desktop**) com foco em **automação de processos**, arquitetura limpa e segurança de dados. Busco construir aplicações práticas e escaláveis que unem boa usabilidade a soluções inteligentes no dia a dia. Graduando em **Análise e Desenvolvimento de Sistemas (ADS)**.
 
-### Tecnologias & Ferramentas
-* **Mobile:** Framework Flutter com a linguagem Dart
-* **Desktop:** Python
-* **Backend:** Firebase, SQLite, MySQL
-* **Versionamento:** Git, GitHub
-* **Ambiente:** VSCode
+* **Stack:** <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="16" height="16" /> Flutter & <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="16" height="16" /> Dart · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16" /> Python · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="16" height="16" /> Firebase · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="16" height="16" /> SQLite · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="16" height="16" /> MySQL
+* **Destaques:** **[Friday](https://github.com/pmiguelbrilhante-gif/Friday)** (assistente de voz Android) · **[TagLig](https://github.com/pmiguelbrilhante-gif/TagLig)** (compartilhamento via NFC e Drive) · **[FinanceCash](https://github.com/pmiguelbrilhante-gif/FinanceCash)** (finanças pessoais) · **AlicerceMB** (ERP para construção civil)
+* **Contato:** pmiguelbrilhante@gmail.com · [LinkedIn](https://www.linkedin.com/in/paulo-m-005a7722a/)
 
-### Projetos
-* **[FinanceCash](https://github.com/pmiguelbrilhante-gif/FinanceCash):** Aplicativo Android de gestão financeira pessoal com leitura automática de notificações bancárias, controle de contas fixas e sincronização em nuvem.
-* **[Friday](https://github.com/pmiguelbrilhante-gif/Friday):** Assistente virtual para Android com reconhecimento de voz e comandos inteligentes para agilizar tarefas do dia a dia.
-* **[TagLig](https://github.com/pmiguelbrilhante-gif/TagCash):** Solução para compartilhamento rápido de links de arquivos e pastas via NFC.
-* **AlicerceMB:** Sistema ERP desenvolvido para a área da construção civil (Construtora e\ou escritório de engenharia). Centralizando todas as operações da empresa.
-
-### Contato
-* **E-mail:** pmiguelbrilhante@gmail.com
-* **LinkedIn:** https://www.linkedin.com/in/paulo-m-005a7722a/
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <sub><strong>Friday</strong></sub><br/>
+      <img src="friday-home.png" width="180" alt="Prévia do Friday" />
+    </td>
+    <td align="center" width="50%">
+      <sub><strong>TagLig</strong></sub><br/>
+      <img src="taglig-home.png" width="180" alt="Prévia do TagLig" />
+    </td>
+  </tr>
+</table>
