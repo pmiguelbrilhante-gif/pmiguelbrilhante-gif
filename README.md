@@ -10,9 +10,11 @@ Desenvolvedor de software (**Mobile** e **Desktop**) com foco em **automação d
   <tr>
     <th align="center" width="50%">Friday</th>
     <th align="center" width="50%">TagLig</th>
+    <th align="center" width="50%">FinanceCash</th>
   </tr>
   <tr>
     <td align="center"><br/><img src="friday-home.png" width="180" alt="Prévia do Friday" /><br/><br/></td>
     <td align="center"><br/><img src="taglig-home.png" width="180" alt="Prévia do TagLig" /><br/><br/></td>
+    <td align="center"><br/><img src="financecash-home.png" width="180" alt="Prévia do FinanceCash" /><br/><br/></td>
   </tr>
 </table>
